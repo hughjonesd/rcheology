@@ -693,16 +693,9 @@ body {
   margin: 0 auto;
   padding: 24px 24px 54px;
 }
-.intro {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px;
-  margin: 0 0 18px;
-}
-.intro-copy { flex: 1 1 500px; }
-.sponsor-logo { display: block; padding: 40px; }
-.sponsor-logo img { display: block; width: 225px; height: 100px; }
+.intro { margin: 0 0 18px; }
+.sponsor-logo { display: inline-block; margin-top: 12px; }
+.sponsor-logo img { display: block; width: 135px; height: 60px; }
 .intro h1 {
   margin: 0 0 3px;
   font-family: inherit;
@@ -896,8 +889,8 @@ ui <- fluidPage(
         img(
           src = "jumping-rivers.svg",
           alt = "Jumping Rivers",
-          width = 225,
-          height = 100
+          width = 135,
+          height = 60
         )
       )
     ),
