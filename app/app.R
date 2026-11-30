@@ -868,10 +868,10 @@ ui <- fluidPage(
         )
       ),
       p(
-        "Your name here! To sponsor this app, ",
+        "rcheology is sponsored by ",
         a(
-          href = "mailto:davidhughjones@gmail.com",
-          "get in touch"
+          href = "https://www.jumpingrivers.com",
+          "JumpingRivers"
         ),
         "."
       )
