@@ -868,12 +868,15 @@ ui <- fluidPage(
         )
       ),
       p(
-        "rcheology is sponsored by ",
-        a(
-          href = "https://www.jumpingrivers.com",
-          "JumpingRivers"
-        ),
-        "."
+        em(
+          "rcheology is sponsored by ",
+          a(
+            href = "https://www.jumpingrivers.com",
+            "JumpingRivers",
+            .noWS = "after"
+          ),
+          "."
+        )
       )
     ),
     div(
