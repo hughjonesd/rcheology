@@ -693,7 +693,16 @@ body {
   margin: 0 auto;
   padding: 24px 24px 54px;
 }
-.intro { margin: 0 0 18px; }
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+.intro-copy { flex: 1 1 500px; }
+.sponsor-logo { display: block; padding: 40px; }
+.sponsor-logo img { display: block; width: 225px; height: 100px; }
 .intro h1 {
   margin: 0 0 3px;
   font-family: inherit;
@@ -856,26 +865,39 @@ ui <- fluidPage(
     class = "app-main",
     div(
       class = "intro",
-      h1("Compare R functions"),
-      p(
-        "Compare a function's recorded arguments and availability between two R versions. ",
-        "For more control, download the ",
-        a(
-          href = "https://github.com/hughjonesd/rcheology",
-          target = "_blank",
-          rel = "noopener noreferrer",
-          "rcheology package."
+      div(
+        class = "intro-copy",
+        h1("Compare R functions"),
+        p(
+          "Compare a function's recorded arguments and availability between two R versions. ",
+          "For more control, download the ",
+          a(
+            href = "https://github.com/hughjonesd/rcheology",
+            target = "_blank",
+            rel = "noopener noreferrer",
+            "rcheology package."
+          )
+        ),
+        p(
+          em(
+            "rcheology is sponsored by ",
+            a(
+              href = "https://www.jumpingrivers.com",
+              "JumpingRivers",
+              .noWS = "after"
+            ),
+            "."
+          )
         )
       ),
-      p(
-        em(
-          "rcheology is sponsored by ",
-          a(
-            href = "https://www.jumpingrivers.com",
-            "JumpingRivers",
-            .noWS = "after"
-          ),
-          "."
+      a(
+        class = "sponsor-logo",
+        href = "https://www.jumpingrivers.com",
+        img(
+          src = "jumping-rivers.svg",
+          alt = "Jumping Rivers",
+          width = 225,
+          height = 100
         )
       )
     ),

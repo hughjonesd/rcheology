@@ -146,7 +146,7 @@ jobs:
           )
           rsconnect::deployApp(
             "app",
-            appFiles = c("app.R", "rcheology-app-data.RData"),
+            appFiles = c("app.R", "rcheology-app-data.RData", "www/jumping-rivers.svg"),
             appId = "01a1a703-dd79-d72a-b895-55649380249f",
             account = "hughjonesd",
             server = "connect.posit.cloud",
